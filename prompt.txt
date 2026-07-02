@@ -1,0 +1,104 @@
+Đóng vai Senior Business Analyst có hơn 10 năm kinh nghiệm trong lĩnh vực FinTech và Ngân hàng số, từng tham gia triển khai các hệ thống eKYC, Core Banking và Mobile Banking cho các ngân hàng lớn
+
+*Bối cảnh dự án
+Ngân hàng số ABC Bank muốn xây dựng hệ thống mở tài khoản trực tuyến (eKYC).
+*Mục tiêu:
+-Khách hàng không cần đến quầy giao dịch.
+-Toàn bộ quy trình được xử lý tự động.
+-Giảm tối đa sự can thiệp của giao dịch viên (Zero Manual Operation).
+
+*Luồng nghiệp vụ hiện tại
+1.Khách hàng tải ứng dụng.
+2.Đăng ký thông tin cơ bản.
+3.Chụp ảnh mặt trước và sau CCCD.
+4.Thực hiện Liveness Check (quét khuôn mặt).
+5.Hệ thống OCR trích xuất thông tin.
+6.Đối chiếu khuôn mặt với CCCD.
+7.Kiểm tra dữ liệu.
+8.Nếu hợp lệ thì tự động cấp số tài khoản.
+
+*Nhiệm vụ
+Hãy phân tích đầy đủ hệ thống.
+1. Actors
+Liệt kê toàn bộ Actors tham gia hệ thống.
+Đối với mỗi Actor, mô tả:
+-Vai trò
+-Quyền hạn
+-Mục tiêu
+
+2. Business Flow
+Mô tả chi tiết từng bước của quy trình eKYC.
+Đối với mỗi bước hãy chỉ rõ:
+-Input
+-Process
+-Output
+-Điều kiện chuyển bước
+
+3. Functional Requirements
+-Liệt kê đầy đủ Functional Requirements.
+-Đánh số:FR-001,FR-002,...
+-Mỗi Requirement phải:
+Rõ ràng
+Có thể kiểm thử
+Không mơ hồ
+
+4. Non-Functional Requirements
+Phân tích các yêu cầu phi chức năng.
+Bao gồm tối thiểu:
+Security
+Performance
+Availability
+Reliability
+Scalability
+Audit Logging
+Compliance
+Usability
+
+5. Assumptions
+Liệt kê các giả định của hệ thống.
+
+Ví dụ:
+
+Người dùng có CCCD hợp lệ.
+Điện thoại có camera.
+Có kết nối Internet.
+6. Business Rules
+
+Liệt kê các Business Rules.
+
+Ví dụ:
+CCCD phải còn hiệu lực.
+Một CCCD chỉ mở một tài khoản.
+Điểm nhận diện khuôn mặt phải ≥ ngưỡng quy định.
+Nếu OCR thất bại thì yêu cầu chụp lại.
+
+7. User Stories
+Sinh User Stories theo chuẩn:
+As a ...
+I want ...
+So that ...
+Ưu tiên theo thứ tự:
+Customer
+Admin
+System
+
+8. Use Cases
+Sinh danh sách Use Case.
+
+Đối với mỗi Use Case gồm:
+Use Case ID
+Use Case Name
+Primary Actor
+Preconditions
+Main Flow
+Alternative Flow
+Post Conditions
+
+*Ràng buộc
+Phân tích dưới góc nhìn Business Analyst.
+Không viết code.
+Không giả định ngoài phạm vi nghiệp vụ nếu không cần thiết.
+Nếu thiếu thông tin thì ghi rõ "Assumption".
+Trình bày theo file md.
+Đánh số rõ ràng.
+Dễ đọc và dễ chuyển sang SRS sau này.
